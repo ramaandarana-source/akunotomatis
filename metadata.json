@@ -1,0 +1,5 @@
+{
+  "name": "JSON Recording Generator",
+  "description": "An application to generate a JSON recording file for browser automation. The user provides an email, and the app generates random data for other fields.",
+  "requestFramePermissions": []
+}
